@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Georgia, serif;
+    background-color: #F7F3ED;
+    color: #39332F;
+    line-height: 1.7;
+}
+header {
+    background-color: #713C43;
+    color: #FFFAF5;
+    text-align: center;
+    padding: 45px 20px 30px;
+    width: 100%;
+}
+    header h1 {
+        color: #FFFAF5;
+        font-size: 46px;
+        margin-bottom: 10px;
+        text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.25);
+    }
+    header p {
+        color: #FFFAF5;
+        font-size: 19px;
+    }
+nav {
+    background-color: #713C43;
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+}
+    nav a {
+        color: #FFFAF5;
+        text-decoration: none;
+        font-size: 16px;
+        padding: 8px 12px;
+        transition: color 0.3s, border-bottom 0.3s;
+    }
+    nav a:hover {
+        color: #E8C9AE;
+    }
+    nav a.attivo {
+        color: #E8C9AE;
+        border-bottom: 2px solid #E8C9AE;
+    }
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+section {
+    background-color: #F5EDE5;
+    padding: 30px;
+    border-radius: 12px;
+}
+    section h2 {
+        color: #713C43;
+        margin-bottom: 15px;
+        font-size: 26px;
+    }
+.introduzione {
+    background-color: #EDE0D3;
+    text-align: center;
+    padding: 55px 35px;
+    margin-bottom: 30px;
+}
+.griglia-sezioni {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.materie-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+    .materia-card {
+        background-color: #EDE0D3;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .materia-card h3 {
+        color: #713C43;
+        margin-bottom: 10px;
+        font-size: 19px;
+    }
+    .materia-card ul {
+        padding-left: 20px;
+    }
+    .materia-card li {
+        margin-bottom: 5px;
+    }
+.esperienze-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+    .esperienza-card {
+        background-color: #EDE0D3;
+        padding: 25px;
+        border-radius: 10px;
+    }
+    .esperienza-card h3 {
+        color: #713C43;
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+    .esperienza-card p {
+        margin-bottom: 12px;
+    }
+    .esperienza-card ul {
+        padding-left: 20px;
+    }
+    .esperienza-card li {
+        margin-bottom: 8px;
+    }
+.esperimenti-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+    .esperimento {
+        text-align: center;
+    }
+    .esperimento img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+    .esperimento img:hover {
+        transform: scale(1.03);
+    }
+    .esperimento h4 {
+        color: #713C43;
+        margin-top: 8px;
+        font-size: 15px;
+    }
+.civica-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+    .civica-card {
+        background-color: #EDE0D3;
+        padding: 25px;
+        border-radius: 10px;
+    }
+    .civica-card h3 {
+        color: #713C43;
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+    .civica-card ul {
+        padding-left: 20px;
+    }
+    .civica-card li {
+        margin-bottom: 8px;
+    }
+main > section + section {
+    margin-top: 25px;
+}
+footer {
+    background-color: #713C43;
+    color: #FFFAF5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+    .footer-percorso {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-top: 12px;
+    }
+    .footer-percorso a {
+        color: #FFFAF5;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+    .footer-percorso a:hover {
+        color: #E8C9AE;
+    }
+    .footer-percorso a.attivo {
+        color: #E8C9AE;
+        text-decoration: underline;
+    }
+    .footer-percorso span {
+        color: #FFFAF5;
+    }
+.link-pagina {
+    display: inline-block;
+    margin-top: 15px;
+    color: #713C43;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+    .link-pagina:hover {
+        color: #A66A70;
+        text-decoration: underline;
+    }
+.scheda-esperimento {
+    margin-top: 25px;
+}
+    .scheda-esperimento ul,
+    .scheda-esperimento ol {
+        padding-left: 25px;
+    }
+    .scheda-esperimento li {
+        margin-bottom: 10px;
+    }
+.formula {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #713C43;
+    background-color: #EDE0D3;
+    padding: 18px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+.torna-fsl {
+    text-align: center;
+    margin-top: 35px;
+}
+    .torna-fsl a {
+        color: #713C43;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .torna-fsl a:hover {
+        color: #A66A70;
+        text-decoration: underline;
+    }
+.istruzione-esperimenti {
+    text-align: center;
+    font-style: italic;
+    color: #713C43;
+    margin: 15px 0 20px;
+}
+@media screen and (max-width: 700px) {
+    header h1 {
+        font-size: 34px;
+    }
+    header p {
+        font-size: 16px;
+    }
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px;
+    }
+    nav a {
+        font-size: 14px;
+    }
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+    section {
+        padding: 22px;
+    }
+    .introduzione {
+        padding: 35px 20px;
+    }
+    .griglia-sezioni,
+    .materie-grid,
+    .esperienze-grid,
+    .esperimenti-grid,
+    .civica-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-percorso {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .formula {
+        font-size: 18px;
+        overflow-wrap: anywhere;
+    }
+}
